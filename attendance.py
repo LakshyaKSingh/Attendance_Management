@@ -14,6 +14,12 @@ def get_date_options():
     yesterday = today - timedelta(days=1)
     return today.strftime("%Y-%m-%d"), yesterday.strftime("%Y-%m-%d")  # Use ISO format for <input type=date>
 
+# -------------------- NEW HELLO WORLD ROUTE --------------------
+@app.route("/hello")
+def hello_world():
+    return "Hello, World!"
+
+
 @app.route("/")
 def index():
     today, yesterday = get_date_options()
